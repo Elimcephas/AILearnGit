@@ -1,0 +1,72 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #f5f0e8;
+      font-family: 'Georgia', serif;
+      color: #3b2f20;
+      padding: 24px;
+    }
+
+    .hero {
+      max-width: 640px;
+      text-align: center;
+      animation: fadeUp 0.6s ease-out;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .hero .subtitle {
+      margin-top: 16px;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #a0693a;
+    }
+
+    .hero .description {
+      margin-top: 24px;
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #6b5e50;
+    }
+
+    .hero .cta {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 16px 32px;
+      background-color: #6b4226;
+      color: #f5f0e8;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 24px rgba(107, 66, 38, 0.15);
+    }
+
+    .hero .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(107, 66, 38, 0.25);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 2.25rem; }
+      .hero .subtitle { font-size: 1.1rem; }
+    }

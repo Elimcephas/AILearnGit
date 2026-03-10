@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elim Cephas — Homepage</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, serif; color: #3b2f20; background: #f5f0e8; }
+
+    /* Header */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 40px; background: #6b4226; color: #f5f0e8;
+    }
+    header .logo { font-size: 1.4rem; font-weight: 700; }
+    header nav a {
+      color: #f5f0e8; text-decoration: none; margin-left: 24px;
+      font-size: 0.95rem; opacity: 0.85; transition: opacity 0.2s;
+    }
+    header nav a:hover { opacity: 1; }
+
+    /* Hero */
+    .hero {
+      position: relative; height: 70vh; display: flex;
+      align-items: center; justify-content: center; text-align: center;
+      background: linear-gradient(rgba(59,47,32,0.55), rgba(59,47,32,0.55)),
+                  url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400&q=80') center/cover;
+      color: #f5f0e8;
+    }
+    .hero h1 { font-size: 3.5rem; letter-spacing: -0.02em; }
+    .hero p { margin-top: 16px; font-size: 1.2rem; max-width: 520px; opacity: 0.9; }
+    .hero a {
+      display: inline-block; margin-top: 32px; padding: 14px 36px;
+      background: #a0693a; color: #f5f0e8; text-decoration: none;
+      border-radius: 8px; font-weight: 600; transition: background 0.3s;
+    }
+    .hero a:hover { background: #8a5730; }
+
+    /* Features */
+    .features { padding: 80px 40px; max-width: 1000px; margin: 0 auto; }
+    .features h2 { text-align: center; font-size: 2rem; margin-bottom: 48px; }
+    .feature-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+    }
+    .feature-card {
+      background: #fff; border-radius: 12px; padding: 32px;
+      box-shadow: 0 4px 24px rgba(107,66,38,0.08); text-align: center;
+    }
+    .feature-card .icon { font-size: 2.5rem; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .feature-card p { font-size: 0.95rem; color: #6b5e50; line-height: 1.6; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 32px 40px;
+      background: #3b2f20; color: #c4b8a8; font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Elim Cephas</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Elim Cephas</h1>
+      <p>Frontend Developer in Progress — building clean, interactive web interfaces that feel intuitive and look beautiful.</p>
+      <a href="#projects">View My Projects</a>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <h2>What I Do</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="icon">🎨</div>
+        <h3>UI Design</h3>
+        <p>Crafting pixel-perfect interfaces with attention to typography, spacing, and color harmony.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">⚡</div>
+        <h3>Responsive Code</h3>
+        <p>Building layouts that adapt seamlessly across devices using modern HTML and CSS.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🧩</div>
+        <h3>Interactive UX</h3>
+        <p>Adding smooth animations and intuitive interactions that bring interfaces to life.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Elim Cephas. All rights reserved.
+  </footer>
+
+</body>
+</html>
